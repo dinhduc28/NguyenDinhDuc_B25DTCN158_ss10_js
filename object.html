@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1. khái báo đối tượng 
+        // const object_name={
+        //     key:value (key :đại điện cho tên thuộc tính,value: đại diện cho giá trị của thuộc tính)
+        // }
+
+        const user = {
+            id: 1,
+            userName:"Nguyễn VĂn A",
+            gender:"Nam",
+            email:"nva@gmail.com",
+        }
+        // thao tác với đối tượng 
+        // 2.1.Thao tác lấy dữ liệu từ đối tượng 
+        console.log("userName: ",user.userName);
+        console.log("email: ",user.email);
+        
+        // Đọc tất cả các key trong 1 đối tượng 
+        for(const key in user){
+            console.log( key);
+
+            // lấy ra giá trị của từng key
+            console.log("value: ",user[key]);
+            
+            
+        }
+
+        // Lấy ra danh sách các key của user(kết quả là  1 mảng của key)
+
+        console.log("danh sách các key: ",Object.keys(user));
+        // danh sách các value của user
+        console.log("danh sách các key: ",Object.values(user));
+
+        // Lấy ra danh sách các key -value của ueser
+         console.log("danh sách các key: ",Object.entries(user));
+
+         // thao tác thêm key -value vào đối tượng 
+         user.address="thanh xuân ,hà nội "; // thao tác thêm 
+         console.log("user sau khi theem: ",user);
+
+
+         // thao tác cập nhật giá trị 
+
+         user.userName=" Lên văn B" // thao tác cập nhật 
+         console.log("user sau khi cập nhật:",user);
+
+
+         // thao tác xóa thông tin 
+         delete user.gender;
+         console.log("user sau khi xõa key: ",user);
+
+         // Lưu ý:Nếu key và value trùng nhau ,thì có thể tối giảm
+
+         const productName = "Cam"
+         const productId=10;
+         
+         const product={
+            productId,
+            productName,
+         };
+         console.log("product: ",product);
+         console.log("productName: ",product.productName);
+         console.log("productID: ",product.productId);
+
+         // ES6 sử dụng cú pháp destructuring để phân rã các key của object
+
+         const{id,userName,email,gender}=user;
+         console.log("ID: ",id);
+         console.log("Username: ",userName);
+         
+         
+         
+         
+         
+
+        
+        
+        
+        
+    </script>
+</body>
+</html>
